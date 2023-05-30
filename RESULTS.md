@@ -4,7 +4,7 @@ When you start the game the first question that will pop up will be:
 
 <img width="741" alt="Captura de pantalla 2023-05-30 a las 23 41 08" src="https://github.com/annatocados/Scientific-Communication/assets/132483389/988fba94-fe7e-4dcf-8132-e15a5b299830">
 
-And just as you start playing, choosing in which column the token will be put in, the computer will put their token too at the same time (of course, not in the same place as yours): 
+And just as you start playing, choosing in which column the token will be put in, the computer will put their token too at the same time (not in the same place as yours, of course): 
 
 This is just an example of how could the first movements be like: 
 
